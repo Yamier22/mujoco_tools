@@ -31,6 +31,7 @@ dependencies = [
     "imageio>=2.9.0",
     "tqdm>=4.62.0",
     "mediapy>=1.2.4",
+    "mink>=0.0.13",
 ]
 
 [project.urls]
@@ -41,7 +42,7 @@ Issues = "https://github.com/shanningzhuang/mujoco_tools/issues"
 
 [project.scripts]
 mujoco_tools = "mujoco_tools.cli:main"
-
+mujoco-mice-ik = "mujoco_tools.mice_ik:main"
 [project.optional-dependencies]
 dev = [
     "pytest>=7.0.0",
